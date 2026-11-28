@@ -1,0 +1,212 @@
+{
+  "title": "Biblioteca viva de repositorios PATAGONIATEC",
+  "updated": "2026-11-28",
+  "categories": [
+    {
+      "id": "bim",
+      "label": "Arquitectura y BIM"
+    },
+    {
+      "id": "cad",
+      "label": "CAD y dibujo técnico"
+    },
+    {
+      "id": "3d",
+      "label": "Modelado y visualización 3D"
+    },
+    {
+      "id": "vr",
+      "label": "Realidad virtual e interactiva"
+    },
+    {
+      "id": "mcp",
+      "label": "MCP e integración con IA"
+    },
+    {
+      "id": "code",
+      "label": "Vibe coding y desarrollo"
+    },
+    {
+      "id": "automation",
+      "label": "Automatización y electrónica"
+    }
+  ],
+  "repositories": [
+    {
+      "name": "FreeCAD",
+      "url": "https://github.com/FreeCAD/FreeCAD",
+      "category": "cad",
+      "categoryLabel": "CAD y dibujo técnico",
+      "type": "Software open source",
+      "description": "Modelado paramétrico, piezas, planos, automatización con Python y flujos de trabajo de ingeniería.",
+      "programs": "FreeCAD; intercambio STEP, STL y DXF",
+      "languages": "C++, Python",
+      "status": "base"
+    },
+    {
+      "name": "IfcOpenShell",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell",
+      "category": "bim",
+      "categoryLabel": "Arquitectura y BIM",
+      "type": "Biblioteca y herramientas BIM",
+      "description": "Lectura, escritura y procesamiento de archivos IFC; base tecnológica para flujos BIM abiertos y Bonsai.",
+      "programs": "Bonsai; Blender; herramientas IFC",
+      "languages": "C++, Python",
+      "status": "investigar"
+    },
+    {
+      "name": "OpenSCAD",
+      "url": "https://github.com/openscad/openscad",
+      "category": "cad",
+      "categoryLabel": "CAD y dibujo técnico",
+      "type": "CAD mediante código",
+      "description": "Generación de sólidos paramétricos describiendo la geometría mediante un lenguaje de programación.",
+      "programs": "OpenSCAD; exportación STL y otros formatos",
+      "languages": "OpenSCAD, C++",
+      "status": "investigar"
+    },
+    {
+      "name": "CadQuery",
+      "url": "https://github.com/CadQuery/cadquery",
+      "category": "cad",
+      "categoryLabel": "CAD y dibujo técnico",
+      "type": "CAD paramétrico con Python",
+      "description": "Construcción de piezas y conjuntos paramétricos mediante scripts Python; útil para componentes mecánicos.",
+      "programs": "Python; exportación STEP y STL",
+      "languages": "Python",
+      "status": "investigar"
+    },
+    {
+      "name": "build123d",
+      "url": "https://github.com/gumyr/build123d",
+      "category": "cad",
+      "categoryLabel": "CAD y dibujo técnico",
+      "type": "CAD paramétrico con Python",
+      "description": "Modelado CAD basado en código Python, con operaciones y construcción de geometría 3D.",
+      "programs": "Python; flujos CAD y fabricación digital",
+      "languages": "Python",
+      "status": "investigar"
+    },
+    {
+      "name": "LibreCAD",
+      "url": "https://github.com/LibreCAD/LibreCAD",
+      "category": "cad",
+      "categoryLabel": "CAD y dibujo técnico",
+      "type": "CAD 2D",
+      "description": "Dibujo técnico bidimensional y trabajo con archivos DXF; alternativa abierta para planos 2D.",
+      "programs": "LibreCAD; DXF; PDF",
+      "languages": "C++",
+      "status": "investigar"
+    },
+    {
+      "name": "Blender",
+      "url": "https://github.com/blender/blender",
+      "category": "3d",
+      "categoryLabel": "Modelado y visualización 3D",
+      "type": "Modelado y creación 3D",
+      "description": "Modelado, materiales, animación, renderizado y scripting para visualización arquitectónica y objetos 3D.",
+      "programs": "Blender; Python",
+      "languages": "C, C++, Python",
+      "status": "investigar"
+    },
+    {
+      "name": "Three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "category": "vr",
+      "categoryLabel": "Realidad virtual e interactiva",
+      "type": "Biblioteca 3D web",
+      "description": "Gráficos 3D en navegador para visualizadores de modelos, escenas interactivas y experiencias web.",
+      "programs": "Web; JavaScript; WebGL y WebGPU",
+      "languages": "JavaScript, TypeScript",
+      "status": "investigar"
+    },
+    {
+      "name": "React Three Fiber",
+      "url": "https://github.com/pmndrs/react-three-fiber",
+      "category": "vr",
+      "categoryLabel": "Realidad virtual e interactiva",
+      "type": "Entorno 3D para React",
+      "description": "Integra escenas Three.js en aplicaciones React; útil para configuradores y visualizadores interactivos.",
+      "programs": "React; Three.js",
+      "languages": "TypeScript",
+      "status": "investigar"
+    },
+    {
+      "name": "A-Frame",
+      "url": "https://github.com/aframevr/aframe",
+      "category": "vr",
+      "categoryLabel": "Realidad virtual e interactiva",
+      "type": "Framework WebXR",
+      "description": "Framework web para crear experiencias 3D y realidad virtual con tecnologías abiertas del navegador.",
+      "programs": "WebXR; navegador; dispositivos compatibles",
+      "languages": "JavaScript",
+      "status": "investigar"
+    },
+    {
+      "name": "Arduino IDE",
+      "url": "https://github.com/arduino/arduino-ide",
+      "category": "automation",
+      "categoryLabel": "Automatización y electrónica",
+      "type": "Entorno de programación",
+      "description": "Entorno para programar placas Arduino; punto de partida para automatización, sensores y prototipos.",
+      "programs": "Arduino IDE; placas Arduino",
+      "languages": "TypeScript, C++",
+      "status": "base"
+    },
+    {
+      "name": "Wokwi",
+      "url": "https://github.com/wokwi",
+      "category": "automation",
+      "categoryLabel": "Automatización y electrónica",
+      "type": "Organización de proyectos y herramientas",
+      "description": "Punto de entrada a proyectos y herramientas del ecosistema Wokwi para simulación de electrónica y microcontroladores.",
+      "programs": "Wokwi; Arduino; ESP32",
+      "languages": "Varios",
+      "status": "base"
+    },
+    {
+      "name": "Awesome Vibe Coding",
+      "url": "https://github.com/taskade/awesome-vibe-coding",
+      "category": "code",
+      "categoryLabel": "Vibe coding y desarrollo",
+      "type": "Directorio curado",
+      "description": "Catálogo amplio de herramientas y recursos para desarrollar software mediante instrucciones en lenguaje natural.",
+      "programs": "Codex y otros asistentes de programación; revisar cada herramienta",
+      "languages": "Varias",
+      "status": "investigar"
+    },
+    {
+      "name": "Awesome Vibe Coding Resources",
+      "url": "https://github.com/acvnace/awesome-vibe-coding-resources",
+      "category": "code",
+      "categoryLabel": "Vibe coding y desarrollo",
+      "type": "Directorio curado",
+      "description": "Colección de recursos y herramientas para flujos de desarrollo asistidos por IA.",
+      "programs": "Asistentes de código y agentes; revisar compatibilidad",
+      "languages": "Varias",
+      "status": "investigar"
+    },
+    {
+      "name": "Model Context Protocol – TypeScript SDK",
+      "url": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "category": "mcp",
+      "categoryLabel": "MCP e integración con IA",
+      "type": "SDK de protocolo",
+      "description": "Kit de desarrollo para implementar clientes y servidores MCP en TypeScript; estudiar para conectar herramientas.",
+      "programs": "Clientes MCP y servidores propios",
+      "languages": "TypeScript",
+      "status": "investigar"
+    },
+    {
+      "name": "tldraw",
+      "url": "https://github.com/tldraw/tldraw",
+      "category": "3d",
+      "categoryLabel": "Modelado y visualización 3D",
+      "type": "SDK de pizarra y canvas",
+      "description": "SDK para crear pizarras y espacios visuales interactivos; puede servir para diagramar ideas y flujos, no es un CAD 3D.",
+      "programs": "Aplicaciones web; diagramación y colaboración",
+      "languages": "TypeScript",
+      "status": "base"
+    }
+  ]
+}
