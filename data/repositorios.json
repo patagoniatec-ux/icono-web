@@ -29,6 +29,10 @@
     {
       "id": "automation",
       "label": "Automatización y electrónica"
+    },
+    {
+      "id": "pc-agent",
+      "label": "Asistentes inteligentes para la PC"
     }
   ],
   "repositories": [
@@ -207,6 +211,61 @@
       "programs": "Aplicaciones web; diagramación y colaboración",
       "languages": "TypeScript",
       "status": "base"
+    },
+    {
+      "name": "Ollama",
+      "url": "https://github.com/ollama/ollama",
+      "category": "pc-agent",
+      "categoryLabel": "Asistentes inteligentes para la PC",
+      "type": "Motor de modelos IA local",
+      "description": "Permite descargar y ejecutar modelos de lenguaje en la propia PC y exponer una API local para conectarlos con otras aplicaciones.",
+      "programs": "Windows; Open WebUI; agentes compatibles; API local",
+      "languages": "Go; modelos de IA",
+      "status": "investigar"
+    },
+    {
+      "name": "Open WebUI",
+      "url": "https://github.com/open-webui/open-webui",
+      "category": "pc-agent",
+      "categoryLabel": "Asistentes inteligentes para la PC",
+      "type": "Interfaz de asistente IA",
+      "description": "Interfaz autoalojada para conversar con modelos locales mediante Ollama o conectar proveedores compatibles. Puede funcionar como centro de trabajo con IA.",
+      "programs": "Ollama; modelos locales y servicios compatibles",
+      "languages": "Python; JavaScript; TypeScript",
+      "status": "investigar"
+    },
+    {
+      "name": "Open WebUI Computer",
+      "url": "https://github.com/open-webui/computer",
+      "category": "pc-agent",
+      "categoryLabel": "Asistentes inteligentes para la PC",
+      "type": "Agente y espacio de trabajo de escritorio",
+      "description": "Proyecto para interactuar con archivos, terminal, editor, navegador, Git y agentes desde una interfaz web local. Requiere revisar permisos y seguridad antes de habilitar acciones.",
+      "programs": "Windows; navegador; terminal; Git; MCP opcional",
+      "languages": "Python; tecnologías web",
+      "status": "investigar"
+    },
+    {
+      "name": "Open Interpreter",
+      "url": "https://github.com/openinterpreter/openinterpreter",
+      "category": "pc-agent",
+      "categoryLabel": "Asistentes inteligentes para la PC",
+      "type": "Agente para ejecutar tareas",
+      "description": "Asistente que puede trabajar con archivos y comandos y, con permisos adecuados, controlar aplicaciones. Conviene probarlo primero en una carpeta aislada.",
+      "programs": "Windows; terminal; aplicaciones de escritorio; Ollama y proveedores cloud",
+      "languages": "Python",
+      "status": "investigar"
+    },
+    {
+      "name": "OpenHands",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "category": "pc-agent",
+      "categoryLabel": "Asistentes inteligentes para la PC",
+      "type": "Agente de desarrollo de software",
+      "description": "Agente orientado a programar, analizar repositorios, modificar código y automatizar tareas de desarrollo. No es un asistente general de Windows listo para controlar cualquier aplicación.",
+      "programs": "GitHub; proyectos de código; entornos locales o servidor",
+      "languages": "Python; TypeScript",
+      "status": "investigar"
     }
   ]
 }
