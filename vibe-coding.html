@@ -1,6 +1,24 @@
 <!doctype html>
 <html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Una introducción al vibe coding para el aula: ideas, ejemplos y un desafío práctico."><meta name="theme-color" content="#172c38"><title>Vibe coding · De la idea a la herramienta</title><style>
 :root{--ink:#172c38;--muted:#53636d;--paper:#f4f3ed;--green:#ccf475;--line:#d7ded7}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:30px}body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.65 system-ui,sans-serif}a{color:inherit;text-underline-offset:4px}button,textarea{font:inherit}button,a.btn{cursor:pointer;border:1px solid var(--ink);border-radius:9px;padding:10px 17px;background:var(--ink);color:white;text-decoration:none;display:inline-block}button:hover,a.btn:hover{filter:brightness(1.15)}button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #14807b;outline-offset:4px}header,main,footer{max-width:1120px;margin:auto;padding:25px 30px}header{display:flex;justify-content:space-between;gap:20px;align-items:center;font-size:15px}header strong{letter-spacing:.06em}nav{display:flex;gap:20px;flex-wrap:wrap}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(44px,7vw,83px);line-height:1.05;letter-spacing:-.055em;max-width:850px;margin-bottom:24px}h2{font-size:clamp(29px,4vw,42px);line-height:1.2;letter-spacing:-.035em}h3{font-size:22px;line-height:1.3;margin-bottom:12px}.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:13px;font-weight:750}.hero{padding:65px 0 60px}.hero p{max-width:730px;font-size:23px;color:var(--muted)}mark{background:var(--green);color:var(--ink);padding:0 .1em}.tags{display:flex;gap:10px;flex-wrap:wrap;font-size:14px}.tags span{border:1px solid var(--line);padding:5px 12px;border-radius:30px}section{padding:45px 0;border-top:1px solid var(--line)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;padding:25px;border:1px solid var(--line);border-radius:14px}.card p{color:var(--muted);margin-bottom:0}.num{font-size:13px;font-weight:bold;display:block;margin-bottom:20px;color:#42713a}.note{margin:25px 0 0;padding:20px 24px;border-left:4px solid #88ad40;background:#e8efdf}.workshop{background:var(--ink);color:white;padding:30px;border-radius:17px}.workshop p{color:#c8d6dc}.tabs{display:flex;gap:10px;margin-bottom:22px;flex-wrap:wrap}.tabs button{background:transparent;border-color:#61717b;color:white}.tabs button[aria-pressed=true]{background:var(--green);color:var(--ink);border-color:var(--green)}#prompt{font-size:21px;max-width:850px}#reason{font-size:16px}textarea{width:100%;min-height:170px;border:1px solid #87969e;border-radius:8px;background:#fff;color:var(--ink);padding:15px;resize:vertical}.light{background:var(--green);color:var(--ink);margin-top:12px}.steps{padding-left:24px}.steps li{padding:7px 0}.split{display:grid;grid-template-columns:1.2fr 1fr;gap:30px}.quiz{display:flex;gap:12px;flex-wrap:wrap}.quiz button{background:#fff;color:var(--ink)}#feedback{min-height:58px;margin:18px 0 0;font-weight:650}.resources a{display:block;margin-top:12px}.fine{font-size:14px;color:var(--muted)}footer{border-top:1px solid var(--line);padding-bottom:40px}body.present{font-size:22px}body.present header,body.present footer{font-size:17px}@media(max-width:720px){header,main,footer{padding-left:20px;padding-right:20px}header{align-items:flex-start;flex-direction:column}.hero{padding:35px 0}.hero p{font-size:20px}.grid,.split{grid-template-columns:1fr}nav{gap:14px}.workshop{padding:23px}section{padding:32px 0}}@media print{body{font-size:12pt;background:white}header,button,.tags,footer nav{display:none}.hero{padding:10px 0}h1{font-size:35pt}h2{font-size:22pt}section{padding:18px 0}.card,.workshop{break-inside:avoid}.workshop{background:#eee;color:#172c38}.workshop p{color:#172c38}textarea{min-height:90px}.grid{gap:10px}.card{padding:15px}}
+
+/* Catálogo vivo de repositorios */
+.repo-toolbar{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:12px;margin:22px 0}
+.repo-toolbar input,.repo-toolbar select{width:100%;min-width:0;padding:12px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);font:inherit}
+.repo-count{font-size:14px;color:var(--muted);margin:0 0 15px}
+.repo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.repo-card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:19px;min-width:0}
+.repo-card h3{font-size:19px;margin:8px 0}
+.repo-card p{font-size:15px;color:var(--muted);margin:8px 0}
+.repo-meta{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}
+.repo-chip{font-size:12px;border:1px solid var(--line);border-radius:20px;padding:3px 9px}
+.repo-status{font-size:12px;font-weight:700;color:#476b31}
+.repo-card a{font-weight:700}
+.repo-empty{padding:22px;border:1px dashed var(--line);border-radius:12px;color:var(--muted);grid-column:1/-1}
+.repo-foot{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;margin-top:18px}
+.repo-foot button{font-size:14px}
+@media(max-width:720px){.repo-toolbar,.repo-grid{grid-template-columns:1fr}}
+
 </style></head><body>
 <header><a href="./">← Genio Coworking</a><strong>AULA · TECNOLOGÍA + IA</strong><button id="present" aria-pressed="false">Modo proyector</button></header>
 <main><div class="hero"><div class="eyebrow">Aprender haciendo · Guía inicial</div><h1>Una idea.<br>Una conversación.<br><mark>Una herramienta.</mark></h1><p>Eso propone el <strong>vibe coding</strong>: describir lo que querés crear para que una IA genere código, probarlo e ir pidiendo cambios.</p><div class="tags"><span>Lectura: 12 minutos</span><span>Desafío: 20 minutos</span><span>Para empezar en clase</span></div><nav style="margin-top:25px"><a href="#conceptos">Lo básico</a><a href="#ejemplo">Ver un ejemplo</a><a href="#desafio">Desafío del aula</a><a href="#propuesta-materia">Propuesta de materia</a><a href="#rtx-spark">NVIDIA RTX Spark</a></nav></div>
@@ -58,6 +76,25 @@
 <div class="resources"><a href="https://www.nvidia.com/es-la/products/rtx-spark/" target="_blank" rel="noopener noreferrer"><strong>Ampliar en español ↗</strong> · NVIDIA RTX Spark</a><a href="https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs" target="_blank" rel="noopener noreferrer"><strong>Leer el anuncio original ↗</strong> · NVIDIA, 16 de octubre de 2026 (inglés)</a></div>
 </section>
 <section class="resources"><div class="eyebrow">Para seguir aprendiendo</div><h2>Dos puertas de entrada.</h2><a href="https://learn.microsoft.com/es-es/training/modules/introduction-vibe-coding/" target="_blank" rel="noopener noreferrer"><strong>Microsoft Learn ↗</strong> · Introducción al vibe coding, instrucciones y prototipos.</a><a href="https://nocodehackers.es/cursos/introduccion-al-vibecoding" target="_blank" rel="noopener noreferrer"><strong>NocodeHackers ↗</strong> · Curso introductorio en español con Claude Code.</a><p class="fine" style="margin-top:18px">Material complementario externo. Revisá requisitos, edad de uso y posibles costos de las herramientas con el docente antes de crear cuentas.</p></section>
+
+<section id="repositorios" aria-labelledby="repos-title">
+<div class="eyebrow">08 / Biblioteca viva · PATAGONIATEC</div>
+<h2 id="repos-title">Explorador de repositorios</h2>
+<p>Una guía en crecimiento para encontrar código, bibliotecas, complementos y herramientas que podamos estudiar, adaptar y conectar con los proyectos de arquitectura, construcción, CAD, BIM, automatización y 3D.</p>
+<div class="repo-toolbar" role="search">
+<input id="repo-search" type="search" placeholder="Buscar por nombre, función o programa…" aria-label="Buscar repositorios">
+<select id="repo-category" aria-label="Filtrar por área"><option value="">Todas las áreas</option></select>
+<select id="repo-status-filter" aria-label="Filtrar por estado"><option value="">Todos los estados</option><option value="base">Herramienta conocida</option><option value="investigar">Por investigar</option></select>
+</div>
+<p id="repo-count" class="repo-count" aria-live="polite">Cargando catálogo…</p>
+<div id="repo-grid" class="repo-grid"><div class="repo-empty">Cargando la biblioteca de repositorios…</div></div>
+<div class="repo-foot">
+<p class="fine" id="repo-updated">Catálogo separado de la página para facilitar su actualización.</p>
+<button id="repo-refresh" type="button">Actualizar catálogo</button>
+</div>
+<p class="note"><strong>Cómo lo mantenemos vivo:</strong> cada nuevo hallazgo se incorpora al archivo de datos del catálogo. Antes de marcarlo como verificado, revisamos documentación, licencia, actividad, requisitos, compatibilidad y una prueba concreta. Un repositorio no implica que exista conexión MCP ni que esté listo para producción.</p>
+</section>
+
 </main><footer><strong>Vibe coding · Crear, probar, comprender.</strong><p class="fine">Material introductorio para el aula · Prof. Marcelo Colombo · Octubre de 2026</p><nav><a href="./">Volver al escritorio</a><button onclick="window.print()">Imprimir / guardar PDF</button></nav></footer>
 <script>
 const samples={vague:['“Haceme una página para la escuela.”','Faltan el destinatario, el objetivo y las funciones. La IA tendrá que completar esos vacíos con suposiciones.'],clear:['“Creá una lista de materiales para una maqueta, en español y usable desde el celular. Permití agregar un material con su cantidad, marcarlo como conseguido y borrarlo. Guardá la lista en este navegador e indicá que no se sincroniza con otros equipos.”','Ahora hay un usuario, una tarea, funciones concretas y una forma de guardar. El siguiente paso es probar cada acción.']};
@@ -65,4 +102,34 @@ document.querySelectorAll('[data-prompt]').forEach(b=>b.onclick=()=>{document.qu
 document.getElementById('present').onclick=function(){const active=document.body.classList.toggle('present');this.setAttribute('aria-pressed',String(active));this.textContent=active?'Vista normal':'Modo proyector'};
 document.getElementById('copy').onclick=async()=>{const t=document.getElementById('draft'),s=document.getElementById('copy-status');try{await navigator.clipboard.writeText(t.value);s.textContent='Consigna copiada.'}catch{t.focus();t.select();s.textContent='Seleccioná y copiá el texto con el menú del dispositivo.'}};
 document.querySelectorAll('[data-answer]').forEach(b=>b.onclick=()=>{document.getElementById('feedback').textContent=b.dataset.answer==='no'?'¡Exacto! Revisá las funciones, los datos y los errores. Poder explicar cómo funciona también es parte del trabajo.':'Todavía falta probarla. Una buena apariencia puede ocultar errores o funciones incompletas.'});
+
+/* Catálogo de repositorios: los registros viven en data/repositorios.json */
+(async function(){
+ const grid=document.getElementById('repo-grid'),search=document.getElementById('repo-search'),category=document.getElementById('repo-category'),status=document.getElementById('repo-status-filter'),count=document.getElementById('repo-count'),updated=document.getElementById('repo-updated');
+ let records=[];
+ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ function render(){
+  const q=search.value.trim().toLocaleLowerCase('es');
+  const rows=records.filter(r=>(!category.value||r.category===category.value)&&(!status.value||r.status===status.value)&&(!q||[r.name,r.description,r.category,r.programs,r.languages].join(' ').toLocaleLowerCase('es').includes(q)));
+  count.textContent=rows.length+' de '+records.length+' recursos';
+  grid.innerHTML=rows.length?rows.map(r=>'<article class="repo-card"><div class="repo-status">'+(r.status==='base'?'HERRAMIENTA CONOCIDA':'POR INVESTIGAR')+'</div><h3>'+esc(r.name)+'</h3><p>'+esc(r.description)+'</p><div class="repo-meta"><span class="repo-chip">'+esc(r.categoryLabel)+'</span><span class="repo-chip">'+esc(r.type)+'</span></div><p><strong>Aplicación:</strong> '+esc(r.programs)+'</p><p><strong>Tecnologías:</strong> '+esc(r.languages)+'</p><a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">Abrir repositorio ↗</a></article>').join(''):'<div class="repo-empty">No encontramos coincidencias. Probá con otra palabra o área.</div>';
+ }
+ async function load(){
+  grid.innerHTML='<div class="repo-empty">Actualizando…</div>';
+  try{
+   const response=await fetch('./data/repositorios.json?actualizacion='+Date.now(),{cache:'no-store'});
+   if(!response.ok)throw new Error('No se pudo leer el catálogo');
+   const data=await response.json();records=data.repositories||[];
+   const selected=category.value;
+   category.innerHTML='<option value="">Todas las áreas</option>'+data.categories.map(c=>'<option value="'+esc(c.id)+'">'+esc(c.label)+'</option>').join('');
+   category.value=selected;
+   updated.textContent='Última revisión editorial: '+esc(data.updated||'sin fecha')+' · Fuente de datos: data/repositorios.json';
+   render();
+  }catch(e){grid.innerHTML='<div class="repo-empty">No se pudo cargar el catálogo. Revisá la conexión y volvé a intentarlo.</div>';count.textContent='Catálogo no disponible';}
+ }
+ [search,category,status].forEach(el=>el.addEventListener('input',render));
+ document.getElementById('repo-refresh').addEventListener('click',load);
+ await load();
+})();
+
 </script></body></html>
